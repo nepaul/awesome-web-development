@@ -388,6 +388,8 @@ It is a Javascript based diagramming and charting tool that renders Markdown-ins
 
 ### Tools
 
+- [PixelArtHive](https://pixelarthive.com/) - Convert images to pixel art and upscale pixel-art sprites in the browser; image processing runs locally.
+
 - ![](https://img.shields.io/github/stars/renzhezhilu/webp2jpg-online?style=social)
  [webp2jpg-online: Online image format converter, jpeg, jpg, PNG, Gif, webp, svg, ICO, bmp files into Jpeg, PNG, webp, ICO, gif files. The conversion can be done locally without uploading the file Online picture format converter, can convert jpeg, jpg, png, gif, webp, svg, ico, bmp files into jpeg, png, webp, ico, gif files. No need to upload files, conversion can be done locally](https://github.com/renzhezhilu/webp2jpg-online)
 - ![](https://img.shields.io/github/stars/joe-bell/plaiceholder?style=social)
